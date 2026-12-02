@@ -377,7 +377,7 @@ GEM
     webrick (1.8.1)
     websocket-driver (0.7.5)
       websocket-extensions (>= 0.1.0)
-    websocket-extensions (0.1.5)
+    websocket-extensions (0.2.0)
     wisper (2.0.1)
     wisper-activejob (1.0.0)
       activejob (>= 4.0.0)
